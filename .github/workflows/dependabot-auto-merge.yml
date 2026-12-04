@@ -2,9 +2,9 @@ name: Dependabot auto-merge
 
 on: pull_request
 
-permissions:
-  contents: write
-  pull-requests: write
+# the merge uses a PAT (so that the merge commit triggers CI/CD on main),
+# the GITHUB_TOKEN doesn't need any permission
+permissions: {}
 
 jobs:
   auto-merge:
@@ -16,4 +16,4 @@ jobs:
         run: gh pr merge --auto --squash "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.AUTO_MERGE_TOKEN }}
