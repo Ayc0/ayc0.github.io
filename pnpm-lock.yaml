@@ -255,14 +255,14 @@ importers:
         specifier: ^3.7.5
         version: 3.7.5
       '@datadog/browser-logs':
-        specifier: ^7.18.0
-        version: 7.18.0(@datadog/browser-rum@7.18.0)
+        specifier: ^7.19.0
+        version: 7.19.0(@datadog/browser-rum@7.19.0)
       '@datadog/browser-rum':
-        specifier: ^7.18.0
-        version: 7.18.0(@datadog/browser-logs@7.18.0)
+        specifier: ^7.19.0
+        version: 7.19.0(@datadog/browser-logs@7.19.0)
       '@datadog/datadog-ci':
-        specifier: ^5.28.0
-        version: 5.28.0
+        specifier: ^5.29.0
+        version: 5.29.0
       '@types/diff':
         specifier: ^8.0.0
         version: 8.0.0
@@ -703,35 +703,35 @@ packages:
     resolution: {integrity: sha512-6V0+8vw/GmH92URQ/Ki12FPhoB3nqaQUJE+5xgbFbB5ok0OXYK5jCQsQQoyR3BzCddHsCpyCFRnIcI1PSOVYkQ==}
     engines: {node: '>=14'}
 
-  '@datadog/browser-core@7.18.0':
-    resolution: {integrity: sha512-cNJSv9nyh+4BsR2Qud7nlPOBhirBU3UAEXTZuFM1if452AA0AHnsU8LGQovh8iUUNdXXUlpvptw5BPsFwfSqwQ==}
+  '@datadog/browser-core@7.19.0':
+    resolution: {integrity: sha512-Ubxx8kg1eH892fE/skMUD9AAzlyjs6MsGOzewVdATbU44IXIJuIFufCsm+bY7a2+nB0zX85g8u26LW1T2YIvqQ==}
 
-  '@datadog/browser-logs@7.18.0':
-    resolution: {integrity: sha512-fEWX66kdminaVKXZ+o/VeNPmG8QviRG6qpRW/fMKV3R1SCiEzGbpc95FqM5At5DhpBmrNML78D0piY3W+ELv3Q==}
+  '@datadog/browser-logs@7.19.0':
+    resolution: {integrity: sha512-gGzo/kzL/KzyLs+gc3Nwq3RLUNxCM51+n1ca0tVk+oDqZd6qAX1z+IpqdwxrWNQlXDfAgJrLPbLPU6Ni91rK8Q==}
     peerDependencies:
-      '@datadog/browser-rum': 7.18.0
+      '@datadog/browser-rum': 7.19.0
     peerDependenciesMeta:
       '@datadog/browser-rum':
         optional: true
 
-  '@datadog/browser-rum-core@7.18.0':
-    resolution: {integrity: sha512-O/zC+54Z4UZOkVb7ExQ3aL+G96RTDBQLDeYgi8v+jGLn9/6fBhfutCFEeQsNecwZp4nb4NY9UMlaESJd2sSvHw==}
+  '@datadog/browser-rum-core@7.19.0':
+    resolution: {integrity: sha512-knyAaaiQpibS7rDDh1kTT7s2beP1xML5svHa9aGCNDWlP3Qsb+YYpFWKjSBdk4bKS53vf12/ZGN81I900htzpQ==}
 
-  '@datadog/browser-rum@7.18.0':
-    resolution: {integrity: sha512-hBLBoQI/qfuhzIEg1+Lk458HUCQ04Uk/Ii7cG8ybZNrOsBGsFHl8gIB9SrAaVXaXFXsFhdpiQaf1Aezxqrku5g==}
+  '@datadog/browser-rum@7.19.0':
+    resolution: {integrity: sha512-bM7uezxt89EPbItIxwUNIf44vF0sJ3tInky3ftJkZlqNDbu9LLq4BVkxcn4bUoEmRBQWTDgRSnRvAZMPgobkIQ==}
     peerDependencies:
-      '@datadog/browser-logs': 7.18.0
+      '@datadog/browser-logs': 7.19.0
     peerDependenciesMeta:
       '@datadog/browser-logs':
         optional: true
 
-  '@datadog/datadog-ci@5.28.0':
-    resolution: {integrity: sha512-tSce/WfSoq6Olsu5ayux/1yLTffb9nknMlPYImhHYX5e2qBo9TMy8ZRoSImftNf+2eRoZOYl1yd5bbZK76x2Fg==}
+  '@datadog/datadog-ci@5.29.0':
+    resolution: {integrity: sha512-hHEI/DI+GHZTNmdiyJB8vrCGSiB1T63ScnlUBJ5bY8CFxpXBLy0eCOggYbAKgEINP9zMnRUF6DztLl9ddIdH1Q==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@datadog/js-core@0.0.22':
-    resolution: {integrity: sha512-N22UfUsHFk9vmWIWESdd4bq2HyfkNoHjppPpnUTsBZI0ivR6+rYpPn51KR/nR5q1Y4CWJNS549W4PUiPFztH1Q==}
+  '@datadog/js-core@0.0.23':
+    resolution: {integrity: sha512-AaDluda54W3mCsRGkjUEO2LjQQP3iwQKi5Lei1WDmGGV7kSb46GnAi6kEUN5PsgOZcQfdDIXEi3Qv27eMJoEDw==}
 
   '@emmetio/abbreviation@2.3.3':
     resolution: {integrity: sha512-mgv58UrU3rh4YgbE/TzgLQwJ3pFsHHhCLqY20aJq+9comytTXUDNGG/SMtSeMJdkpxgXSXunBGLD8Boka3JyVA==}
@@ -4024,33 +4024,33 @@ snapshots:
 
   '@ctrl/tinycolor@4.3.0': {}
 
-  '@datadog/browser-core@7.18.0':
+  '@datadog/browser-core@7.19.0':
     dependencies:
-      '@datadog/js-core': 0.0.22
+      '@datadog/js-core': 0.0.23
 
-  '@datadog/browser-logs@7.18.0(@datadog/browser-rum@7.18.0)':
+  '@datadog/browser-logs@7.19.0(@datadog/browser-rum@7.19.0)':
     dependencies:
-      '@datadog/browser-core': 7.18.0
-      '@datadog/js-core': 0.0.22
+      '@datadog/browser-core': 7.19.0
+      '@datadog/js-core': 0.0.23
     optionalDependencies:
-      '@datadog/browser-rum': 7.18.0(@datadog/browser-logs@7.18.0)
+      '@datadog/browser-rum': 7.19.0(@datadog/browser-logs@7.19.0)
 
-  '@datadog/browser-rum-core@7.18.0':
+  '@datadog/browser-rum-core@7.19.0':
     dependencies:
-      '@datadog/browser-core': 7.18.0
-      '@datadog/js-core': 0.0.22
+      '@datadog/browser-core': 7.19.0
+      '@datadog/js-core': 0.0.23
 
-  '@datadog/browser-rum@7.18.0(@datadog/browser-logs@7.18.0)':
+  '@datadog/browser-rum@7.19.0(@datadog/browser-logs@7.19.0)':
     dependencies:
-      '@datadog/browser-core': 7.18.0
-      '@datadog/browser-rum-core': 7.18.0
-      '@datadog/js-core': 0.0.22
+      '@datadog/browser-core': 7.19.0
+      '@datadog/browser-rum-core': 7.19.0
+      '@datadog/js-core': 0.0.23
     optionalDependencies:
-      '@datadog/browser-logs': 7.18.0(@datadog/browser-rum@7.18.0)
+      '@datadog/browser-logs': 7.19.0(@datadog/browser-rum@7.19.0)
 
-  '@datadog/datadog-ci@5.28.0': {}
+  '@datadog/datadog-ci@5.29.0': {}
 
-  '@datadog/js-core@0.0.22': {}
+  '@datadog/js-core@0.0.23': {}
 
   '@emmetio/abbreviation@2.3.3':
     dependencies:
