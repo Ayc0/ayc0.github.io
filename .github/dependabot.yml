@@ -6,12 +6,12 @@
 version: 2
 updates:
   - package-ecosystem: "npm"
-    directory: &directory "/"
-    assignees: &assignees
+    directory: "/"
+    assignees:
       - Ayc0
-    schedule: &schedule
+    schedule:
       interval: "weekly"
-    cooldown: &cooldown
+    cooldown:
       default-days: 3
     ignore:
       - dependency-name: sharp # needs to follow Astro's optionalDependency version
@@ -35,7 +35,10 @@ updates:
           - "@datadog/*"
 
   - package-ecosystem: "github-actions"
-    directory: *directory
-    assignees: *assignees
-    schedule: *schedule
-    cooldown: *cooldown
+    directory: "/"
+    assignees:
+      - Ayc0
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
