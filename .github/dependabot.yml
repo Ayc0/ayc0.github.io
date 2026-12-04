@@ -6,10 +6,10 @@
 version: 2
 updates:
   - package-ecosystem: "npm"
-    directory: "/"
-    assignees:
+    directory: &directory "/"
+    assignees: &assignees
       - Ayc0
-    schedule:
+    schedule: &schedule
       interval: "weekly"
     cooldown: &cooldown
       default-days: 3
@@ -35,9 +35,7 @@ updates:
           - "@datadog/*"
 
   - package-ecosystem: "github-actions"
-    directory: "/"
-    assignees:
-      - Ayc0
-    schedule:
-      interval: "weekly"
+    directory: *directory
+    assignees: *assignees
+    schedule: *schedule
     cooldown: *cooldown
