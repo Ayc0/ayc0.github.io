@@ -44,7 +44,7 @@
     "@types/reveal.js": "^5.2.2",
     "astro": "^7.4.13",
     "mdast-util-to-string": "^4.0.0",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1",
