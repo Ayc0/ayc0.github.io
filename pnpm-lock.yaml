@@ -230,8 +230,8 @@ importers:
         specifier: npm:react-dom@^18.3.1
         version: react-dom@18.3.1(patch_hash=713749ac4d7816aac2dd7a26e1343333a0a50cefd5964110775693de0408cb12)(react@18.3.1)(react@19.2.6)
       react-konva:
-        specifier: ^19.2.5
-        version: 19.2.5(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        specifier: ^19.2.7
+        version: 19.2.7(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       reveal.js:
         specifier: ^6.0.2
         version: 6.0.2
@@ -2938,8 +2938,8 @@ packages:
     peerDependencies:
       react: ^19.2.6
 
-  react-konva@19.2.5:
-    resolution: {integrity: sha512-AdsuDB59GdB86QdenTAqRzr6Tfw3z9x9Opxo4BoqDjdNLsjekF9a1VhN4FlMPvg0qtrMl3d4dNmagaUTGH7fSA==}
+  react-konva@19.2.7:
+    resolution: {integrity: sha512-z/mxVITj2W+MQ8+TeD7ONMnMvy99hj4NJ4UfmWbjJcdeUOm8AZR41cCfwRZTryE3/z4r2/nOyckRNlr0GP+G3w==}
     peerDependencies:
       konva: ^8.0.1 || ^7.2.5 || ^9.0.0 || ^10.0.0
       react: ^19.2.0
@@ -6500,7 +6500,7 @@ snapshots:
       react: 19.2.6
       scheduler: 0.27.0
 
-  react-konva@19.2.5(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  react-konva@19.2.7(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
       '@types/react-reconciler': 0.33.0(@types/react@19.3.3)
       its-fine: 2.0.0(@types/react@19.3.3)(react@19.2.6)
