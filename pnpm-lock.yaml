@@ -206,8 +206,8 @@ importers:
         specifier: ^9.0.0
         version: 9.0.0
       konva:
-        specifier: ^10.12.0
-        version: 10.12.0
+        specifier: ^10.13.0
+        version: 10.13.0
       lit:
         specifier: ^3.3.3
         version: 3.3.3
@@ -231,7 +231,7 @@ importers:
         version: react-dom@18.3.1(patch_hash=713749ac4d7816aac2dd7a26e1343333a0a50cefd5964110775693de0408cb12)(react@18.3.1)(react@19.2.6)
       react-konva:
         specifier: ^19.2.7
-        version: 19.2.7(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 19.2.7(@types/react@19.3.3)(konva@10.13.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       reveal.js:
         specifier: ^6.0.2
         version: 6.0.2
@@ -2187,8 +2187,8 @@ packages:
     resolution: {integrity: sha512-dhG34DXATL5hSxJbIexCft8FChFXtmskoZYnoPWjXQuebWYCNkVeV3KkGegCK9CP1oswI/vQibS2GY7Em/sJJA==}
     engines: {node: '>= 8'}
 
-  konva@10.12.0:
-    resolution: {integrity: sha512-fpiXwisFo5IV1Q7JyR18E8nWZbNiyFMNtYsk9cp4NrCbxT7FuzstzVjMBE072OyD1uwsuOvqBvHmO+G9la35Iw==}
+  konva@10.13.0:
+    resolution: {integrity: sha512-PnEuosEJ+zg+/F/M7tP0r4y2ytk1r04qm212YqQXV21nuSc7HL8OuMx1GsGYOH3vtR/+w0fSnnmIt1TPmbhMVA==}
     peerDependencies:
       '@napi-rs/canvas': ^1.1.0
       canvas: ^3.0.0
@@ -5507,7 +5507,7 @@ snapshots:
 
   klona@2.0.6: {}
 
-  konva@10.12.0: {}
+  konva@10.13.0: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
@@ -6337,11 +6337,11 @@ snapshots:
       react: 19.2.6
       scheduler: 0.27.0
 
-  react-konva@19.2.7(@types/react@19.3.3)(konva@10.12.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  react-konva@19.2.7(@types/react@19.3.3)(konva@10.13.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
       '@types/react-reconciler': 0.33.0(@types/react@19.3.3)
       its-fine: 2.0.0(@types/react@19.3.3)(react@19.2.6)
-      konva: 10.12.0
+      konva: 10.13.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
       react-reconciler: 0.33.0(react@19.2.6)
