@@ -1,0 +1,2 @@
+import"./rolldown-runtime.BLXQ4ufn.js";import{t as e}from"./react.fIRf_5iY.js";import{t}from"./jsx-runtime.DuJro6_u.js";e();var n=t(),r=()=>(0,n.jsx)(n.Fragment,{children:(0,n.jsxs)(`div`,{children:[`Random: `,Math.random()]})});export{r as HydrationIssue};
+//# sourceMappingURL=HydrationIssue.BDjTn83f.js.map
