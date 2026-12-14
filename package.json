@@ -48,7 +48,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1",
-    "sequoia-cli": "^0.5.7",
+    "sequoia-cli": "^0.5.8",
     "sharp": "0.34.3",
     "typescript": "^6.0.3",
     "unist-util-filter": "^5.0.1"
