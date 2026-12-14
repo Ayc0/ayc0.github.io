@@ -1,0 +1,2 @@
+import"./rolldown-runtime.BLXQ4ufn.js";import{t as e}from"./react.fIRf_5iY.js";import{t}from"./client.CsPcl9yE.js";import{t as n}from"./jsx-runtime.DuJro6_u.js";e();var r=t(),i=n();(0,r.hydrateRoot)(document.getElementById(`root`),(0,i.jsx)(`div`,{children:`World`}));
+//# sourceMappingURL=hydration-nothing.astro_astro_type_script_index_1_lang.Bco2INE5.js.map
