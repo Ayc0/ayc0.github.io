@@ -236,8 +236,8 @@ importers:
         specifier: ^6.0.2
         version: 6.0.2
       ssim.js:
-        specifier: ^3.5.0
-        version: 3.5.0
+        specifier: ^5.0.1
+        version: 5.0.1
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -3176,8 +3176,9 @@ packages:
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
 
-  ssim.js@3.5.0:
-    resolution: {integrity: sha512-Aj6Jl2z6oDmgYFFbQqK7fght19bXdOxY7Tj03nF+03M9gCBAjeIiO8/PlEGMfKDwYpw4q6iBqVq2YuREorGg/g==}
+  ssim.js@5.0.1:
+    resolution: {integrity: sha512-ExY4gkZFtzKPLzTOHauqgzrLCibqx0A1JH11Lrepn7gAvAmExmiK8JbI/xt2u5ABiiKdTtYwCXU9a0ZDNI4G/Q==}
+    engines: {node: '>=22.14'}
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -6984,7 +6985,7 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  ssim.js@3.5.0: {}
+  ssim.js@5.0.1: {}
 
   std-env@4.3.0: {}
 
