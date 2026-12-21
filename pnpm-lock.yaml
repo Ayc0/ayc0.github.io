@@ -198,7 +198,7 @@ importers:
         version: 0.43.3(@astrojs/markdown-remark@7.4.0)(astro@7.5.1(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))(typescript@6.0.3)
       bippy:
         specifier: ^0.7.3
-        version: 0.7.3(@types/react@19.3.3)(react@19.2.6)
+        version: 0.7.3(@types/react@19.3.4)(react@19.2.6)
       colorjs.io:
         specifier: ^0.7.1
         version: 0.7.1
@@ -231,7 +231,7 @@ importers:
         version: react-dom@18.3.1(patch_hash=713749ac4d7816aac2dd7a26e1343333a0a50cefd5964110775693de0408cb12)(react@18.3.1)(react@19.2.6)
       react-konva:
         specifier: ^19.2.7
-        version: 19.2.7(@types/react@19.3.3)(konva@10.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 19.2.7(@types/react@19.3.4)(konva@10.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       reveal.js:
         specifier: ^6.0.2
         version: 6.0.2
@@ -247,7 +247,7 @@ importers:
         version: 7.4.0
       '@astrojs/react':
         specifier: ^7.1.10
-        version: 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
+        version: 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
       '@astrojs/rss':
         specifier: ^4.0.20
         version: 4.0.20
@@ -267,11 +267,11 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0
       '@types/react':
-        specifier: ^19.3.3
-        version: 19.3.3
+        specifier: ^19.3.4
+        version: 19.3.4
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.3)
+        version: 19.3.0(@types/react@19.3.4)
       '@types/reveal.js':
         specifier: ^5.2.2
         version: 5.2.2
@@ -1614,8 +1614,8 @@ packages:
     peerDependencies:
       '@types/react': '*'
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/reveal.js@5.2.2':
     resolution: {integrity: sha512-U6wdIeFZPR77zjaZCrFNPzKjjfdFr4Dj0WUAZ+UYgXGjwqYCnjpCngeS0hb+28FLL0QzE9jXBikvB7xxAQi5sg==}
@@ -3842,12 +3842,12 @@ snapshots:
     dependencies:
       prismjs: 1.30.0
 
-  '@astrojs/react-renderer@0.1.5(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))':
+  '@astrojs/react-renderer@0.1.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
       '@astrojs/runtime': 0.1.4
-      '@types/react': 19.3.3
-      '@types/react-dom': 19.3.0(@types/react@19.3.3)
+      '@types/react': 19.3.4
+      '@types/react-dom': 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
       entities: 9.0.0
       react: 19.2.6
@@ -3859,12 +3859,12 @@ snapshots:
       - oxc-transform-react
       - vite
 
-  '@astrojs/react@7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))':
+  '@astrojs/react@7.1.10(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.0
-      '@astrojs/react-renderer': 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
-      '@types/react': 19.3.3
-      '@types/react-dom': 19.3.0(@types/react@19.3.3)
+      '@astrojs/react-renderer': 0.1.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
+      '@types/react': 19.3.4
+      '@types/react-dom': 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react': 6.3.1(vite@8.4.2(@types/node@26.6.6)(esbuild@0.25.10)(yaml@2.9.1))
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
@@ -4863,19 +4863,19 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.3)':
+  '@types/react-dom@19.3.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@types/react-reconciler@0.28.9(@types/react@19.3.3)':
+  '@types/react-reconciler@0.28.9(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@types/react-reconciler@0.33.0(@types/react@19.3.3)':
+  '@types/react-reconciler@0.33.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.3
 
@@ -5112,9 +5112,9 @@ snapshots:
       is-alphanumerical: 2.0.1
       is-decimal: 2.0.1
 
-  bippy@0.7.3(@types/react@19.3.3)(react@19.2.6):
+  bippy@0.7.3(@types/react@19.3.4)(react@19.2.6):
     dependencies:
-      '@types/react-reconciler': 0.33.0(@types/react@19.3.3)
+      '@types/react-reconciler': 0.33.0(@types/react@19.3.4)
       react: 19.2.6
     transitivePeerDependencies:
       - '@types/react'
@@ -5724,9 +5724,9 @@ snapshots:
 
   iso-datestring-validator@2.2.2: {}
 
-  its-fine@2.0.0(@types/react@19.3.3)(react@19.2.6):
+  its-fine@2.0.0(@types/react@19.3.4)(react@19.2.6):
     dependencies:
-      '@types/react-reconciler': 0.28.9(@types/react@19.3.3)
+      '@types/react-reconciler': 0.28.9(@types/react@19.3.4)
       react: 19.2.6
     transitivePeerDependencies:
       - '@types/react'
@@ -6573,10 +6573,10 @@ snapshots:
       react: 19.2.6
       scheduler: 0.27.0
 
-  react-konva@19.2.7(@types/react@19.3.3)(konva@10.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  react-konva@19.2.7(@types/react@19.3.4)(konva@10.14.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
-      '@types/react-reconciler': 0.33.0(@types/react@19.3.3)
-      its-fine: 2.0.0(@types/react@19.3.3)(react@19.2.6)
+      '@types/react-reconciler': 0.33.0(@types/react@19.3.4)
+      its-fine: 2.0.0(@types/react@19.3.4)(react@19.2.6)
       konva: 10.14.0
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
